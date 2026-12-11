@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-label="Language use across 36 repositories">
+<rect x="0.75" y="0.75" width="478.5" height="478.5" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="24" y="38" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Language mix · 36 repositories</text>
+<path d="M240.00,72.00 A78,78 0 0 1 313.00,177.48 L279.31,164.80 A42,42 0 0 0 240.00,108.00 Z" fill="#3178c6"/>
+<path d="M313.00,177.48 A78,78 0 0 1 265.75,223.63 L253.87,189.64 A42,42 0 0 0 279.31,164.80 Z" fill="#00ADD8"/>
+<path d="M265.75,223.63 A78,78 0 0 1 200.05,216.99 L218.49,186.07 A42,42 0 0 0 253.87,189.64 Z" fill="#dea584"/>
+<path d="M200.05,216.99 A78,78 0 0 1 164.87,170.96 L199.54,161.28 A42,42 0 0 0 218.49,186.07 Z" fill="#3572A5"/>
+<path d="M164.87,170.96 A78,78 0 0 1 165.49,126.93 L199.88,137.58 A42,42 0 0 0 199.54,161.28 Z" fill="#e34c26"/>
+<path d="M165.49,126.93 A78,78 0 0 1 188.38,91.53 L212.20,118.52 A42,42 0 0 0 199.88,137.58 Z" fill="#89e051"/>
+<path d="M188.38,91.53 A78,78 0 0 1 211.72,77.31 L224.77,110.86 A42,42 0 0 0 212.20,118.52 Z" fill="#f1e05a"/>
+<path d="M211.72,77.31 A78,78 0 0 1 227.79,72.96 L233.42,108.52 A42,42 0 0 0 224.77,110.86 Z" fill="#AA6746"/>
+<path d="M227.79,72.96 A78,78 0 0 1 239.51,72.00 L239.74,108.00 A42,42 0 0 0 233.42,108.52 Z" fill="#A97BFF"/>
+<path d="M239.51,72.00 A78,78 0 0 1 240.00,72.00 L240.00,108.00 A42,42 0 0 0 239.74,108.00 Z" fill="#8b949e"/>
+<text x="240" y="156" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">36</text>
+<text x="240" y="174" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">repos</text>
+<circle cx="46" cy="285" r="6" fill="#3178c6"/>
+<text x="62" y="290" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">TypeScript</text>
+<text x="196" y="290" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">30.7%</text>
+<circle cx="46" cy="317" r="6" fill="#00ADD8"/>
+<text x="62" y="322" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Go</text>
+<text x="196" y="322" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">13.9%</text>
+<circle cx="46" cy="349" r="6" fill="#dea584"/>
+<text x="62" y="354" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Rust</text>
+<text x="196" y="354" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">13.9%</text>
+<circle cx="46" cy="381" r="6" fill="#3572A5"/>
+<text x="62" y="386" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Python</text>
+<text x="196" y="386" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">12.1%</text>
+<circle cx="46" cy="413" r="6" fill="#e34c26"/>
+<text x="62" y="418" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">HTML</text>
+<text x="196" y="418" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">9.1%</text>
+<circle cx="266" cy="285" r="6" fill="#89e051"/>
+<text x="282" y="290" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Shell</text>
+<text x="416" y="290" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">8.7%</text>
+<circle cx="266" cy="317" r="6" fill="#f1e05a"/>
+<text x="282" y="322" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">JavaScript</text>
+<text x="416" y="322" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">5.6%</text>
+<circle cx="266" cy="349" r="6" fill="#AA6746"/>
+<text x="282" y="354" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Solidity</text>
+<text x="416" y="354" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">3.4%</text>
+<circle cx="266" cy="381" r="6" fill="#A97BFF"/>
+<text x="282" y="386" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Kotlin</text>
+<text x="416" y="386" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">2.4%</text>
+<circle cx="266" cy="413" r="6" fill="#8b949e"/>
+<text x="282" y="418" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Other</text>
+<text x="416" y="418" text-anchor="end" fill="#9198a1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">0.1%</text>
+<text x="24" y="458" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10">language share averaged across all repos with code · GitLab language stats · Dec 2026</text>
+</svg>
